@@ -1,96 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script defer src="/_vercel/insights/script.js"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@exampledev/new.css@1.1.2/new.min.css"
-    />
-    <title>Vercel HTML Starter</title>
-    <meta
-      name="description"
-      content="High-performance HTML based website template."
-    />
-  </head>
-  <body>
-    <h1>Vercel HTML Starter</h1>
-    <p>
-      This template is a simple, but powerful single
-      <code>index.html</code> file deployed to
-      <a href="https://vercel.com">Vercel</a>. When your site is deployed, all
-      static assets (like HTML, JavaScript, CSS, images, and more) are deployed
-      globally to every
-      <a href="https://vercel.com/docs/concepts/edge-network/overview"
-        >Vercel Edge Network</a
-      >
-      region.
-    </p>
-    <h2>Simple, privacy-friendly analytics</h2>
-    <p>
-      Want to understand your visitor traffic? Vercel Analytics gives you
-      first-party, privacy-friendly traffic analytics for your HTML site. This
-      template is already configured using the following script:
-    </p>
-    <pre><code>&lt;script defer src="/_vercel/insights/script.js"&gt;&lt;/script&gt;</code></pre>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/analytics">Vercel Analytics</a>.
-    </p>
-    <h2>Integrated with git</h2>
-    <p>
-      Deploying updates to your site is as simple as
-      <code>git push</code> thanks to Vercel's advanced
-      <a href="https://vercel.com/docs/concepts/git">Git Integration</a>.
-      Support for GitHub, GitLab, Bitbucket is zero-configuration, and with the
-      flexible Vercel CLI and API, you can integrate with any tool possible.
-    </p>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/git">Git Integration</a>.
-    </p>
-    <h2>Fast <code>gzip</code> compression</h2>
-    <p>
-      To help ensure the smallest possible file sizes for your static assets,
-      the Vercel Edge Network compresses files by default using
-      <code>gzip</code>. You can also optionally use
-      <code>brotli</code> compressesion if you prefer.
-    </p>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/edge-network/compression"
-        >compression</a
-      >.
-    </p>
-    <h2>Advanced routing configuration</h2>
-    <p>
-      Vercel gives you a variety of ways to configure the routing of your
-      website. For example, adding redirects, rewrites, or headers to your page.
-      While you can use <code>vercel.json</code> to define these through JSON,
-      you can also express your routing configuration as code using
-      <a href="https://vercel.com/docs/concepts/functions/edge-middleware"
-        >Vercel Edge Middleware</a
-      >.
-    </p>
-    <p>
-      Middleware runs before the
-      <a href="https://vercel.com/docs/concepts/edge-network/caching"
-        >Vercel Edge Network Cache</a
-      >, so you can configure routing exactly as your application needs. For
-      example, this template uses <code>middleware.js</code> defined in the root
-      of the repository to add additional security headers to the site:
-    </p>
-    <pre><code>referrer-policy: origin-when-cross-origin
-strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-content-type-options: nosniff
-x-dns-prefetch-control: on
-x-frame-options: DENY</code></pre>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/functions/edge-middleware"
-        >Vercel Edge Middleware</a
-      >.
-    </p>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultra.sh brand book</title>
+<meta name="description" content="The Ultra.sh brand book as a 3D object: turn the pages, spin it, and make a video. Designed by Pixelup Labs.">
+<meta property="og:title" content="Ultra.sh brand book">
+<meta property="og:description" content="Turn the pages of the printed brand book in 3D. Designed by Pixelup Labs.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Geist;font-weight:400;src:url(fonts/geist-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Geist;font-weight:500;src:url(fonts/geist-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Archivo Expanded";font-weight:360;src:url(fonts/archivo-expanded-360.woff2) format("woff2");font-display:swap}
+/* One fixed brand palette in both themes: the studio is lit by its set, not by the page theme. */
+:root{color-scheme:dark;--k:#000;--k2:#0E0E0D;--k3:#1B1B19;--rule:#2C2C29;--on:#F4F4EE;--dim:#A6A69E;--lime:#D0EF0E;--plain:#676767}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--k);color:var(--on);font:15px/1.35 Geist,"Helvetica Neue",Arial,sans-serif;overflow:hidden;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) auto}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;border-radius:0;padding:0;cursor:pointer;min-height:44px}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:2px solid var(--lime);outline-offset:-3px}
+[hidden]{display:none!important}
+.cut{clip-path:polygon(0 0,calc(100% - 11px) 0,100% 11px,100% 100%,11px 100%,0 calc(100% - 11px))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{position:relative;overflow:hidden;touch-action:none;cursor:grab;background:#050505;outline-offset:-4px;--ink:#fff;--wash:rgba(0,0,0,.42);--line:rgba(255,255,255,.2)}
+#stage[data-tone=light]{--ink:#000;--wash:rgba(255,255,255,.36);--line:rgba(0,0,0,.18)}
+#stage.drag{cursor:grabbing}
+#view{position:absolute;display:block}
+.top{isolation:isolate;position:absolute;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;pointer-events:none;color:var(--ink);transition:color .4s}
+.top::before{content:"";position:absolute;inset:0 0 -50px;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.3) 45%,transparent);z-index:-1}
+[data-tone=light] .top::before,.filming .top::before{display:none}
+.top>*{pointer-events:auto}
+h1{margin:0;line-height:0}
+#logo{display:block;width:118px;height:24px;background:currentColor;-webkit-mask:url(logo.svg) left/contain no-repeat;mask:url(logo.svg) left/contain no-repeat}
+.brands{display:flex;align-items:center;gap:14px;margin:0;line-height:0}
+.brands>i{width:1px;height:22px;background:currentColor;opacity:.4}
+#agency{display:block;width:135px;height:17px;background:currentColor;-webkit-mask:url(pixelup.svg) left/auto 100% no-repeat;mask:url(pixelup.svg) left/auto 100% no-repeat}
+.acts{display:flex;gap:8px}
+#full{width:44px;display:grid;place-items:center}
+#full svg{width:20px}
+#film{background:var(--lime);color:#000;font-weight:500;padding:0 20px}
+[data-tone=light] #film{background:#000;color:#fff}
+.strip{position:absolute;inset:auto 0 0;padding:0 20px 18px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;pointer-events:none;color:var(--ink);transition:color .4s}
+.set{display:flex;pointer-events:auto;overflow-x:auto;scrollbar-width:none;background:var(--wash);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.set::-webkit-scrollbar{display:none}
+.filming #views{display:none}
+.set button{flex:none;display:flex;align-items:center;gap:9px;padding:0 13px;font-size:14px;position:relative}
+.set button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--ink);transform:scaleX(0);transition:transform .25s}
+.set button[aria-pressed=true]::after{transform:none}
+.set i{width:22px;height:22px;flex:none;box-shadow:0 0 0 1px var(--line);clip-path:polygon(0 0,68% 0,100% 32%,100% 100%,32% 100%,0 68%)}
+#ink{position:absolute;width:1px;height:1px;opacity:0;left:40%;bottom:60px}
+#guide{position:absolute;pointer-events:none;box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+#guide span{position:absolute;left:0;right:0;border:0 dashed rgba(255,255,255,.55);background:rgba(0,0,0,.18);font-size:12px;color:#fff;padding:5px 8px}
+#guide span:first-child{top:0;height:11%;border-bottom-width:1px}#guide span:last-child{bottom:0;height:20%;border-top-width:1px;display:flex;align-items:flex-end}
+#stage.rec #guide{box-shadow:0 0 0 3px #FF4030}
+#live{position:absolute;left:50%;top:18px;transform:translateX(-50%);background:#FF4030;color:#000;font-weight:500;padding:0 18px;display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+#live::before{content:"";width:12px;height:12px;background:#000}
+#load{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--lime);transition:width .2s,opacity .4s}
+#flat{position:absolute;inset:72px 0 0;display:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:0 16px 16px}
+#flat img{height:100%;max-width:100%;object-fit:contain;scroll-snap-align:center;flex:none}
+@media(max-width:1080px){.strip{flex-direction:column-reverse;align-items:flex-start;gap:8px}.set{max-width:100%}}
+@media(max-width:560px){#agency{width:20px}.brands{gap:10px}#logo{width:98px;height:20px}.top{padding:12px 14px}.strip{padding:0 14px 12px}.set button{padding:0 11px}}
+</style>
+<main id="stage" tabindex="0" aria-label="3D brand book. Left and right arrow keys turn pages, drag to spin.">
+  <canvas id="view"></canvas>
+  <div id="guide" hidden><span>Covered by the app</span><span>Covered by the caption and buttons</span></div>
+  <div class="top"><h1 class="brands"><span id="logo" role="img" aria-label="Ultra.sh brand book"></span><i></i><span id="agency" role="img" aria-label="by Pixelup Labs"></span></h1>
+    <div class="acts"><button id="full" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button id="film" class="cut" aria-expanded="false">Make a video</button></div></div>
+  <button id="live" hidden>Stop 0.0 s</button>
+  <div class="strip"><div class="set" id="sets" role="group" aria-label="Studio set"></div><div class="set" id="views" role="group" aria-label="View"></div></div>
+  <input id="ink" type="color" value="#676767" aria-label="Plain set colour" tabindex="-1">
+  <div id="flat"></div><div id="load"></div>
+</main>
+<style>
+#panel{width:352px;background:var(--k2);border-left:1px solid var(--rule);display:flex;flex-direction:column;grid-row:1/3;grid-column:2}
+#panel>header{display:flex;align-items:center;justify-content:space-between;padding:10px 10px 0 20px}
+h2{margin:0;font-size:22px;font-weight:500;letter-spacing:-.02em}
+#shut{width:44px;display:grid;place-items:center}#shut svg{width:18px}
+#opts{flex:1;overflow-y:auto;padding:6px 20px 20px;scrollbar-width:thin;scrollbar-color:#444 transparent}
+fieldset{border:0;margin:18px 0 0;padding:0}
+legend,.lab{padding:0;font-size:14px;color:var(--dim);margin:0 0 8px}
+.moves{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.moves button{background:var(--k2);text-align:left;padding:10px 12px;font-weight:500;line-height:1.25}
+.moves small{display:block;font-size:13px;font-weight:400;color:var(--dim);margin-top:2px}
+.moves button:hover{background:var(--k3)}
+.moves button[aria-pressed=true]{background:var(--lime);color:#000}.moves button[aria-pressed=true] small{color:#2b3200}
+.moves [data-k="My take"]{grid-column:1/-1}
+#rec{grid-column:1/-1;display:flex;align-items:center;gap:12px}
+#rec::before{content:"";width:14px;height:14px;border-radius:50%;background:#FF4030;flex:none}
+.fm{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--rule)}
+.fm button{height:76px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:7px;padding-bottom:8px;font-size:13px;border-left:1px solid var(--rule)}
+.fm button:first-child{border:0}
+.fm i{display:block;border:2px solid var(--dim)}
+.fm button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--on);color:#000}.fm button[aria-pressed=true] i{border-color:#000;background:var(--lime)}
+#fnote{margin:8px 0 0;font-size:14px;color:var(--dim)}
+.wh{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.wh label,.txt{display:flex;align-items:center;border:1px solid var(--rule);padding-left:12px;color:var(--dim);font-size:14px}
+input[type=number],input[type=text]{width:100%;height:44px;border:0;background:none;color:var(--on);font-size:16px;padding:0 10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.seg{display:flex;border:1px solid var(--rule)}.seg button{flex:1;font-size:14px}.seg button+button{border-left:1px solid var(--rule)}
+.sl{display:grid;grid-template-columns:1fr auto;align-items:center;margin-top:14px;font-size:14px;color:var(--dim)}
+.sl output{color:var(--on);font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;background:none;height:44px;width:100%;margin:0;cursor:pointer}
+.sl input{grid-column:1/-1;height:36px}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--lime) var(--p,0%),#55554F var(--p,0%))}
+input[type=range]::-moz-range-track{height:2px;background:#55554F}input[type=range]::-moz-range-progress{height:2px;background:var(--lime)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:22px;margin-top:-10px;background:var(--lime);clip-path:polygon(0 0,60% 0,100% 22%,100% 100%,40% 100%,0 78%)}
+input[type=range]::-moz-range-thumb{width:12px;height:22px;border:0;border-radius:0;background:var(--lime)}
+.ck{display:flex;align-items:center;justify-content:space-between;min-height:44px;font-size:15px;cursor:pointer}
+.ck input{appearance:none;width:40px;height:22px;background:#3A3A36;margin:0;position:relative;cursor:pointer;transition:background .2s}
+.ck input::before{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;background:#fff;transition:transform .2s}
+.ck input:checked{background:var(--lime)}.ck input:checked::before{transform:translateX(18px);background:#000}
+#go{padding:14px 20px 18px;border-top:1px solid var(--rule);background:var(--k)}
+.big{width:100%;height:52px;background:var(--lime);color:#000;font-weight:500;font-size:16px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.pair button{background:var(--k3);font-size:14px}.pair button:hover{background:#292926}
+#info{margin:0 0 10px;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}
+#bar{height:6px;background:var(--k3);margin:0 0 10px}#bar b{display:block;height:100%;width:0;background:var(--lime)}
+#out video,#out img{display:block;max-width:100%;max-height:min(38vh,340px);margin:0 auto 12px;background:#000}
+@media(max-width:900px){body.filming{grid-template:42dvh minmax(0,1fr)/minmax(0,1fr)}#panel{width:auto;grid-row:2;grid-column:1;border:0;border-top:1px solid var(--rule)}body.filming #dock{display:none}#out video,#out img{max-height:26vh}#go{padding:10px 20px 12px}}
+</style>
+<aside id="panel" hidden aria-label="Make a video">
+  <header><h2>Make a video</h2><button id="shut" aria-label="Close video maker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 4 16 16M20 4 4 20"/></svg></button></header>
+  <div id="opts">
+    <fieldset style="margin-top:8px"><legend>Movement</legend><div class="moves" id="moves"></div></fieldset>
+    <fieldset><legend>Format</legend><div class="fm" id="formats"></div><p id="fnote"></p>
+      <div class="wh" id="wh" hidden><label>W <input id="w" type="number" min="240" max="3840" step="2" inputmode="numeric"></label><label>H <input id="h" type="number" min="240" max="3840" step="2" inputmode="numeric"></label></div></fieldset>
+    <label class="sl"><span id="lenlab">Length</span><output id="secsv"></output><input id="secs" type="range" min="3" max="30" step=".5"></label>
+    <label class="sl"><span>Book size in frame</span><output id="zoomv"></output><input id="zoom" type="range" min="50" max="180" step="1"></label>
+    <div class="two" style="margin-top:14px"><div><p class="lab">Resolution</p><div class="seg" id="size"></div></div><div><p class="lab">Frames a second</p><div class="seg" id="fps"></div></div></div>
+    <div class="two" style="margin-top:14px"><div><p class="lab">Quality</p><div class="seg" id="quality"></div></div><div><p class="lab">File</p><div class="seg" id="kind"></div></div></div>
+    <fieldset><legend>On the video</legend>
+      <label class="txt">Text <input id="line" type="text" maxlength="90" placeholder="Add a line"></label>
+      <p class="lab" style="margin-top:14px">Logo</p><div class="seg" id="mark"></div>
+      <label class="ck" style="margin-top:6px">Pixelup Labs end card<input id="card" type="checkbox"></label>
+      <label class="ck" id="safewrap">Show what the app covers<input id="safe" type="checkbox"></label></fieldset>
+  </div>
+  <div id="go">
+    <p id="info" aria-live="polite"></p><div id="bar" hidden><b></b></div><div id="out" hidden></div>
+    <button class="big cut" id="make">Create video</button>
+    <div class="pair" id="pair"><button id="play">Pause preview</button><button id="still">Save a still</button></div>
+  </div>
+</aside>
+<style>
+#dock{background:var(--k);display:flex;align-items:stretch;height:64px;border-top:1px solid var(--rule);position:relative;grid-column:1}
+#dock>button{flex:none}
+#prev,#next{width:60px;display:grid;place-items:center;border-right:1px solid var(--rule)}
+#prev svg,#next svg{width:22px}
+#where{flex:none;width:236px;margin:0;align-self:center;padding:0 20px;overflow:hidden}
+#where b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#where span{color:var(--dim);font-size:13px}
+.track{flex:1;position:relative;display:flex;align-items:center;margin-right:24px}
+.track i{position:absolute;top:50%;width:2px;height:12px;margin:-6px 0 0 -1px;background:#77776F;pointer-events:none}
+.track input{position:relative}
+#toc{padding:0 22px;border-left:1px solid var(--rule)}
+#toc[aria-expanded=true]{background:var(--on);color:#000}
+#list{position:absolute;right:0;left:0;bottom:100%;background:rgba(0,0,0,.93);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(10,1fr);gap:14px;padding:18px 20px 14px}
+#list button{text-align:left;font-size:14px;line-height:1.2;padding-bottom:8px}
+#list i{display:block;aspect-ratio:160/113;background:url(p/sheet.jpg) 0 0/800% 800%;margin-bottom:8px;outline:1px solid var(--rule);transition:transform .25s}
+#list button:hover i{transform:translateY(-4px)}#list button[aria-current=true]{color:var(--lime)}
+@media(max-width:1000px){#list{display:flex;overflow-x:auto}#list button{flex:none;width:122px}}
+@media(max-width:560px){#prev,#next{width:50px}#where{width:auto;flex:1;padding:0 12px}.track{display:none}#toc{padding:0 16px}}
+</style>
+<footer id="dock">
+  <button id="prev" aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4 7 12l8 8"/></svg></button>
+  <button id="next" aria-label="Next page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 4 8 8-8 8"/></svg></button>
+  <p id="where" aria-live="polite"><b>Front cover</b><span>A4 landscape</span></p>
+  <div class="track" id="track"><input id="pos" type="range" min="0" max="32" value="0" aria-label="Position in the book"></div>
+  <button id="toc" aria-expanded="false" aria-controls="list">Contents</button>
+  <nav id="list" hidden aria-label="Contents"></nav>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
 </html>

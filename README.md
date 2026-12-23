@@ -1,14 +1,28 @@
----
-name: HTML Starter
-slug: html-starter-with-analytics
-description: HTML5 template with analytics and advanced routing configuration.
-deployUrl: https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/solutions/html&project-name=html
-relatedTemplates:
-  - nextjs-boilerplate
----
+# Ultra.sh brand book, 3D
 
-# HTML Starter
+An interactive 3D version of the printed Ultra.sh brand book, with seven studio sets and a video maker.
+Plain static files: no build step and no dependencies to install.
 
-This is a starter HTML5 templates which is configured with Vercel Analytics (through a `script` tag), advanced routing with [Vercel Edge Middleware](https://vercel.com/docs/concepts/functions/edge-middleware), as well as some basic styles
+## Run it locally
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/solutions/html&project-name=html)
+    npx serve .
+
+Open it through a server, not by double-clicking `index.html`.
+
+## What is where
+
+| Path | What it holds |
+| --- | --- |
+| `p/` | Page images: `front`, `01` to `60`, `back`, `spine`, and `sheet` (thumbnails) |
+| `p/m/` | Half-size copies, shown while pages turn |
+| `js/book.js` | The book: pages, turning, page names |
+| `js/sets.js` | Studio sets |
+| `js/film.js` | Camera moves, video formats, encoder |
+| `js/card.js` | Pixelup Labs end card |
+| `js/app.js` | Interface and video maker |
+
+## Update a page
+
+Replace the image in `p/` (1600 x 1131) and `p/m/` (800 x 566) under the same name, then push to `main`. Vercel publishes it.
+
+Uses three.js, mp4-muxer and webm-muxer (MIT), and the Geist and Archivo fonts (SIL OFL).
