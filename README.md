@@ -23,6 +23,6 @@ Open it through a server, not by double-clicking `index.html`.
 
 ## Update a page
 
-Replace the image in `p/` (1600 x 1131) and `p/m/` (800 x 566) under the same name, then push to `main`. Vercel publishes it.
+Replace the image in `p/` (1600 x 1131) and `p/m/` (800 x 566) under the same name, then push to `main`. GitHub Pages publishes it at https://pixeluplabs.github.io/ultra-brandbook/ in a minute or two.
 
 Uses three.js, mp4-muxer and webm-muxer (MIT), and the Geist and Archivo fonts (SIL OFL).
